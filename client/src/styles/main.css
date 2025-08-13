@@ -1,0 +1,12 @@
+body.light { background:#f4f4f4; color:#222; }
+body.dark { background:#181818; color:#f4f4f4; }
+nav { padding:1em; background:#333;}
+nav a { color:#fff; margin: 0 1em; text-decoration:none;}
+.project-card { border: 1px solid #ddd; background: #fff; margin: 1em 0; padding: 1em; border-radius:4px;}
+.modal-backdrop {position:fixed;inset-block-start:0;inset-inline-start:0;inset-inline-end:0;inset-block-end:0;background:rgba(0,0,0,0.7);}
+.modal-content {background:#fff;margin:10% auto;padding:2em;max-inline-size:400px;position:relative;}
+.loader { text-align:center;margin:2em;font-size:1.5em;}
+@media (max-width:600px) {
+  .project-card { font-size:0.9em;}
+  nav { font-size:1em;}
+}
